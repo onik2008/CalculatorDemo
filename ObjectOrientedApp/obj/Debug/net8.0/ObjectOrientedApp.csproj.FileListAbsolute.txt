@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\bin\Debug\net8.0\ObjectOrientedApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\bin\Debug\net8.0\ObjectOrientedApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\bin\Debug\net8.0\ObjectOrientedApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\bin\Debug\net8.0\ObjectOrientedApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\bin\Debug\net8.0\ObjectOrientedApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ObjectOrientedApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ObjectOrientedApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ObjectOrientedApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ObjectOrientedApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ObjectOrientedApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\refint\ObjectOrientedApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ObjectOrientedApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ObjectOrientedApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ObjectOrientedApp\obj\Debug\net8.0\ref\ObjectOrientedApp.dll

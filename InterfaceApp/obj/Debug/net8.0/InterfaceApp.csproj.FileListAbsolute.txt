@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\InterfaceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\InterfaceApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\InterfaceApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\InterfaceApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\bin\Debug\net8.0\InterfaceApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\bin\Debug\net8.0\InterfaceApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\bin\Debug\net8.0\InterfaceApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\bin\Debug\net8.0\InterfaceApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\bin\Debug\net8.0\InterfaceApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\InterfaceApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\refint\InterfaceApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\InterfaceApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\InterfaceApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\InterfaceApp\obj\Debug\net8.0\ref\InterfaceApp.dll

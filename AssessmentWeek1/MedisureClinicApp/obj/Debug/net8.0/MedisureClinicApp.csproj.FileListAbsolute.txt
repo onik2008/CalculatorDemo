@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\MedisureClinicApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\MedisureClinicApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\MedisureClinicApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\MedisureClinicApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\bin\Debug\net8.0\MedisureClinicApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\bin\Debug\net8.0\MedisureClinicApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\bin\Debug\net8.0\MedisureClinicApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\bin\Debug\net8.0\MedisureClinicApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\bin\Debug\net8.0\MedisureClinicApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\MedisureClinicApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\refint\MedisureClinicApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\MedisureClinicApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\MedisureClinicApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AssessmentWeek1\MedisureClinicApp\obj\Debug\net8.0\ref\MedisureClinicApp.dll

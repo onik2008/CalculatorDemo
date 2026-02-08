@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ArrayDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ArrayDemoApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ArrayDemoApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ArrayDemoApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\bin\Debug\net8.0\ArrayDemoApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\bin\Debug\net8.0\ArrayDemoApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\bin\Debug\net8.0\ArrayDemoApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\bin\Debug\net8.0\ArrayDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\bin\Debug\net8.0\ArrayDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ArrayDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\refint\ArrayDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ArrayDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ArrayDemoApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\ArrayDemoApp\obj\Debug\net8.0\ref\ArrayDemoApp.dll

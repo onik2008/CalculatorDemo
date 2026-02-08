@@ -1,0 +1,4 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\IndexerExcepDemoApp\obj\Debug\net8.0\IndexerExcepDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\IndexerExcepDemoApp\obj\Debug\net8.0\IndexerExcepDemoApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\IndexerExcepDemoApp\obj\Debug\net8.0\IndexerExcepDemoApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\IndexerExcepDemoApp\obj\Debug\net8.0\IndexerExcepDemoApp.csproj.CoreCompileInputs.cache

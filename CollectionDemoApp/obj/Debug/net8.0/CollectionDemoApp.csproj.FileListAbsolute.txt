@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\CollectionDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\CollectionDemoApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\CollectionDemoApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\CollectionDemoApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\bin\Debug\net8.0\CollectionDemoApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\bin\Debug\net8.0\CollectionDemoApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\bin\Debug\net8.0\CollectionDemoApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\bin\Debug\net8.0\CollectionDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\bin\Debug\net8.0\CollectionDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\CollectionDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\refint\CollectionDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\CollectionDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\CollectionDemoApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CollectionDemoApp\obj\Debug\net8.0\ref\CollectionDemoApp.dll

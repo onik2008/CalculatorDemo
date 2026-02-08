@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\bin\Debug\net8.0\SalaryEmployee.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\bin\Debug\net8.0\SalaryEmployee.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\bin\Debug\net8.0\SalaryEmployee.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\bin\Debug\net8.0\SalaryEmployee.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\bin\Debug\net8.0\SalaryEmployee.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\SalaryEmployee.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\SalaryEmployee.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\SalaryEmployee.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\SalaryEmployee.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\SalaryEmployee.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\refint\SalaryEmployee.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\SalaryEmployee.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\SalaryEmployee.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\SalaryEmployee\obj\Debug\net8.0\ref\SalaryEmployee.dll

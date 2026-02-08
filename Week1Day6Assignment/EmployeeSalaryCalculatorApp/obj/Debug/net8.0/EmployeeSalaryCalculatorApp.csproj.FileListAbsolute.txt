@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\bin\Debug\net8.0\EmployeeSalaryCalculatorApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\bin\Debug\net8.0\EmployeeSalaryCalculatorApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\bin\Debug\net8.0\EmployeeSalaryCalculatorApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\bin\Debug\net8.0\EmployeeSalaryCalculatorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\bin\Debug\net8.0\EmployeeSalaryCalculatorApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\EmployeeSalaryCalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\EmployeeSalaryCalculatorApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\EmployeeSalaryCalculatorApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\EmployeeSalaryCalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\EmployeeSalaryCalculatorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\refint\EmployeeSalaryCalculatorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\EmployeeSalaryCalculatorApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\EmployeeSalaryCalculatorApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\EmployeeSalaryCalculatorApp\obj\Debug\net8.0\ref\EmployeeSalaryCalculatorApp.dll

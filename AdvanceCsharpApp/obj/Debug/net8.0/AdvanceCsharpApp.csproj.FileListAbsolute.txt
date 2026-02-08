@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\bin\Debug\net8.0\AdvanceCsharpApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\bin\Debug\net8.0\AdvanceCsharpApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\bin\Debug\net8.0\AdvanceCsharpApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\bin\Debug\net8.0\AdvanceCsharpApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\bin\Debug\net8.0\AdvanceCsharpApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\AdvanceCsharpApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\AdvanceCsharpApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\AdvanceCsharpApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\AdvanceCsharpApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\AdvanceCsharpApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\refint\AdvanceCsharpApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\AdvanceCsharpApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\AdvanceCsharpApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\AdvanceCsharpApp\obj\Debug\net8.0\ref\AdvanceCsharpApp.dll

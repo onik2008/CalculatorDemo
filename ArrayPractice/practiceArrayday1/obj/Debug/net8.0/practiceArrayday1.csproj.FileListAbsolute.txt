@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\practiceArrayday1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\practiceArrayday1.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\practiceArrayday1.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\practiceArrayday1.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\bin\Debug\net8.0\practiceArrayday1.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\bin\Debug\net8.0\practiceArrayday1.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\bin\Debug\net8.0\practiceArrayday1.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\bin\Debug\net8.0\practiceArrayday1.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\bin\Debug\net8.0\practiceArrayday1.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\practiceArrayday1.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\refint\practiceArrayday1.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\practiceArrayday1.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\practiceArrayday1.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\ArrayPractice\practiceArrayday1\obj\Debug\net8.0\ref\practiceArrayday1.dll

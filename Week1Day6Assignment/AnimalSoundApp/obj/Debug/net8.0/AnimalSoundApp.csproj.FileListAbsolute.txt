@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\bin\Debug\net8.0\AnimalSoundApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\bin\Debug\net8.0\AnimalSoundApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\bin\Debug\net8.0\AnimalSoundApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\bin\Debug\net8.0\AnimalSoundApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\bin\Debug\net8.0\AnimalSoundApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\AnimalSoundApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\AnimalSoundApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\AnimalSoundApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\AnimalSoundApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\AnimalSoundApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\refint\AnimalSoundApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\AnimalSoundApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\AnimalSoundApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1Day6Assignment\AnimalSoundApp\obj\Debug\net8.0\ref\AnimalSoundApp.dll

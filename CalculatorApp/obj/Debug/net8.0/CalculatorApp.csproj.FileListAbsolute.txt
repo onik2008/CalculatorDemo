@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\bin\Debug\net8.0\CalculatorApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\bin\Debug\net8.0\CalculatorApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\bin\Debug\net8.0\CalculatorApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\bin\Debug\net8.0\CalculatorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\bin\Debug\net8.0\CalculatorApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\CalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\CalculatorApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\CalculatorApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\CalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\CalculatorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\refint\CalculatorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\CalculatorApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\CalculatorApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\CalculatorApp\obj\Debug\net8.0\ref\CalculatorApp.dll

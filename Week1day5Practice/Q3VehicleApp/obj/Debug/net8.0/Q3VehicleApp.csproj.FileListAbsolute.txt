@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\Q3VehicleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\Q3VehicleApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\Q3VehicleApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\Q3VehicleApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\bin\Debug\net8.0\Q3VehicleApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\bin\Debug\net8.0\Q3VehicleApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\bin\Debug\net8.0\Q3VehicleApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\bin\Debug\net8.0\Q3VehicleApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\bin\Debug\net8.0\Q3VehicleApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\Q3VehicleApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\refint\Q3VehicleApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\Q3VehicleApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\Q3VehicleApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q3VehicleApp\obj\Debug\net8.0\ref\Q3VehicleApp.dll

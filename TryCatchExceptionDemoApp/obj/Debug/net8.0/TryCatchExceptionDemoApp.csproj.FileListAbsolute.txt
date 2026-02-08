@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\TryCatchExceptionDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\TryCatchExceptionDemoApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\TryCatchExceptionDemoApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\TryCatchExceptionDemoApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\bin\Debug\net8.0\TryCatchExceptionDemoApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\bin\Debug\net8.0\TryCatchExceptionDemoApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\bin\Debug\net8.0\TryCatchExceptionDemoApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\bin\Debug\net8.0\TryCatchExceptionDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\bin\Debug\net8.0\TryCatchExceptionDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\TryCatchExceptionDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\refint\TryCatchExceptionDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\TryCatchExceptionDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\TryCatchExceptionDemoApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\TryCatchExceptionDemoApp\obj\Debug\net8.0\ref\TryCatchExceptionDemoApp.dll

@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\bin\Debug\net8.0\Week_1_PracticeApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\bin\Debug\net8.0\Week_1_PracticeApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\bin\Debug\net8.0\Week_1_PracticeApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\bin\Debug\net8.0\Week_1_PracticeApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\bin\Debug\net8.0\Week_1_PracticeApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\Week_1_PracticeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\Week_1_PracticeApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\Week_1_PracticeApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\Week_1_PracticeApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\Week_1_PracticeApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\refint\Week_1_PracticeApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\Week_1_PracticeApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\Week_1_PracticeApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week_1_PracticeApp\obj\Debug\net8.0\ref\Week_1_PracticeApp.dll

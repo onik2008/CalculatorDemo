@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\bin\Debug\net8.0\FileHandlingApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\bin\Debug\net8.0\FileHandlingApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\bin\Debug\net8.0\FileHandlingApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\bin\Debug\net8.0\FileHandlingApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\bin\Debug\net8.0\FileHandlingApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\FileHandlingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\FileHandlingApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\FileHandlingApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\FileHandlingApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\FileHandlingApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\refint\FileHandlingApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\FileHandlingApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\FileHandlingApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\FileHandlingApp\obj\Debug\net8.0\ref\FileHandlingApp.dll

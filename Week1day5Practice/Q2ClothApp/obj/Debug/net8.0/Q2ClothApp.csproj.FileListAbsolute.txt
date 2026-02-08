@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\bin\Debug\net8.0\Q2ClothApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\bin\Debug\net8.0\Q2ClothApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\bin\Debug\net8.0\Q2ClothApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\bin\Debug\net8.0\Q2ClothApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\bin\Debug\net8.0\Q2ClothApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\Q2ClothApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\Q2ClothApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\Q2ClothApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\Q2ClothApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\Q2ClothApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\refint\Q2ClothApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\Q2ClothApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\Q2ClothApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q2ClothApp\obj\Debug\net8.0\ref\Q2ClothApp.dll

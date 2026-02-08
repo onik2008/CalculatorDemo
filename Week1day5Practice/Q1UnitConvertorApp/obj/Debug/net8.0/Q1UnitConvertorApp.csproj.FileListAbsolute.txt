@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\Q1UnitConvertorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\Q1UnitConvertorApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\Q1UnitConvertorApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\Q1UnitConvertorApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\bin\Debug\net8.0\Q1UnitConvertorApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\bin\Debug\net8.0\Q1UnitConvertorApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\bin\Debug\net8.0\Q1UnitConvertorApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\bin\Debug\net8.0\Q1UnitConvertorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\bin\Debug\net8.0\Q1UnitConvertorApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\Q1UnitConvertorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\refint\Q1UnitConvertorApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\Q1UnitConvertorApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\Q1UnitConvertorApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\Week1day5Practice\Q1UnitConvertorApp\obj\Debug\net8.0\ref\Q1UnitConvertorApp.dll

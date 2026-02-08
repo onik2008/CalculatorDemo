@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\bin\Debug\net8.0\week2assignmenttest.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\bin\Debug\net8.0\week2assignmenttest.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\bin\Debug\net8.0\week2assignmenttest.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\bin\Debug\net8.0\week2assignmenttest.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\bin\Debug\net8.0\week2assignmenttest.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\week2assignmenttest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\week2assignmenttest.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\week2assignmenttest.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\week2assignmenttest.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\week2assignmenttest.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\refint\week2assignmenttest.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\week2assignmenttest.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\week2assignmenttest.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\week2assignmenttest\obj\Debug\net8.0\ref\week2assignmenttest.dll

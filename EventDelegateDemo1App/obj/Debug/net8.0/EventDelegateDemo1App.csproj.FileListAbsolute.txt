@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\EventDelegateDemo1App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\EventDelegateDemo1App.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\EventDelegateDemo1App.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\EventDelegateDemo1App.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\bin\Debug\net8.0\EventDelegateDemo1App.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\bin\Debug\net8.0\EventDelegateDemo1App.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\bin\Debug\net8.0\EventDelegateDemo1App.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\bin\Debug\net8.0\EventDelegateDemo1App.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\bin\Debug\net8.0\EventDelegateDemo1App.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\EventDelegateDemo1App.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\refint\EventDelegateDemo1App.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\EventDelegateDemo1App.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\EventDelegateDemo1App.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\EventDelegateDemo1App\obj\Debug\net8.0\ref\EventDelegateDemo1App.dll

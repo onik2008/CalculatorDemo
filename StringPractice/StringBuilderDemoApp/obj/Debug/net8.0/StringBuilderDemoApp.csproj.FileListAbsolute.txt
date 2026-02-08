@@ -1,0 +1,14 @@
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\bin\Debug\net8.0\StringBuilderDemoApp.exe
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\bin\Debug\net8.0\StringBuilderDemoApp.deps.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\bin\Debug\net8.0\StringBuilderDemoApp.runtimeconfig.json
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\bin\Debug\net8.0\StringBuilderDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\bin\Debug\net8.0\StringBuilderDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\StringBuilderDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\StringBuilderDemoApp.AssemblyInfoInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\StringBuilderDemoApp.AssemblyInfo.cs
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\StringBuilderDemoApp.csproj.CoreCompileInputs.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\StringBuilderDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\refint\StringBuilderDemoApp.dll
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\StringBuilderDemoApp.pdb
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\StringBuilderDemoApp.genruntimeconfig.cache
+C:\Users\Aman Agarwal\Desktop\dotnet\CalculatorDemo\StringPractice\StringBuilderDemoApp\obj\Debug\net8.0\ref\StringBuilderDemoApp.dll
